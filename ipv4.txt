@@ -13,6 +13,7 @@ cp4.cloudflare.com
 gateway.icloud.com
 guzzoni.apple.com
 ibyteimg.com
+byteoversea.net
 ls.apple.com
 mask-api.icloud.com
 mask-h2.icloud.com
