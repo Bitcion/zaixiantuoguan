@@ -9,8 +9,6 @@ apple-relay.fastly-edge.com
 battle.net
 bitfinex.com
 byteoversea.net
-challenges.cloudflare.com
-cp4.cloudflare.com
 gateway.icloud.com
 guzzoni.apple.com
 ibyteimg.com
