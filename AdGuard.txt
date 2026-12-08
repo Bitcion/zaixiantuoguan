@@ -1,2 +1,1 @@
 ||wikipedia.org^$dnstype=~A|~CNAME
-||investing.com^$dnstype=~A|~CNAME
