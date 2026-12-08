@@ -13,7 +13,6 @@ byteoversea.net
 gateway.icloud.com
 guzzoni.apple.com
 ibyteimg.com
-investing.com
 ls.apple.com
 mask-api.icloud.com
 mask-h2.icloud.com
