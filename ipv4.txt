@@ -9,6 +9,7 @@ apple-relay.fastly-edge.com
 battle.net
 bitfinex.com
 byteoversea.net
+cncbinternational.com
 gateway.icloud.com
 guzzoni.apple.com
 ibyteimg.com
@@ -20,4 +21,3 @@ mxyssr.com
 playtika.com
 rockstargames.com
 smoot.apple.com
-cncbinternational.com
