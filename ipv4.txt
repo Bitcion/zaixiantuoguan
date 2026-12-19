@@ -8,10 +8,8 @@ apple-relay.cloudflare.com
 apple-relay.fastly-edge.com
 battle.net
 bitfinex.com
-byteoversea.net
 gateway.icloud.com
 guzzoni.apple.com
-ibyteimg.com
 ls.apple.com
 mask-api.icloud.com
 mask-h2.icloud.com
