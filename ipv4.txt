@@ -1,5 +1,6 @@
 #屏蔽ipv6,在gfwDLC.txt中添加
 wikipedia.org
+investing.com
 #自定义gfw,直接在下面添加
 
 apple-dns.net
