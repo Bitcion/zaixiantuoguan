@@ -12,3 +12,4 @@
 #+.cp4.cloudflare.com
 +.cnbeta.com.tw
 +.playtika.com
++.investing.com
