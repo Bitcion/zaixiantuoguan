@@ -1,2 +1,1 @@
 ||wikipedia.org^$dnstype=~A|~CNAME
-||challenges.cloudflare.com^$dnstype=~A|~CNAME

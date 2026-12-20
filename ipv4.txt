@@ -1,6 +1,5 @@
 #屏蔽ipv6,在gfwDLC.txt中添加
 wikipedia.org
-challenges.cloudflare.com
 #自定义gfw,直接在下面添加
 
 apple-dns.net
@@ -9,6 +8,7 @@ apple-relay.cloudflare.com
 apple-relay.fastly-edge.com
 battle.net
 bitfinex.com
+challenges.cloudflare.com
 gateway.icloud.com
 guzzoni.apple.com
 ls.apple.com
