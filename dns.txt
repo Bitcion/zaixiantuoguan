@@ -1,4 +1,3 @@
 +.bitfinex.com
 +.schwab.com
 +.interactivebrokers.com
-+.challenges.cloudflare.com
